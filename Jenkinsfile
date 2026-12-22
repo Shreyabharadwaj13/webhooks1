@@ -1,6 +1,8 @@
 pipeline {
     agent any
-
+environment{
+    PATH= "C:\Users\shrey\AppData\Local\Programs\Python\Python315\python.exe;${env.path}"
+}
     stages {
 
         stage('Checkout') {
